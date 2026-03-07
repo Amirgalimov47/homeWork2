@@ -1,5 +1,52 @@
 public class Main {
     public static void main(String[] args) {
-
+byte a = 1;
+        System.out.println("Значение переменной a с типом byte равно " + a);
+short b = 2;
+        System.out.println("Значение переменной b с типом short равно " + b);
+int c = 3;
+        System.out.println("Значение переменной c с типом int равно " + c);
+long d = 4;
+        System.out.println("Значение переменной d с типом long равно " + d);
+float e = 5f;
+        System.out.println("Значение переменной e с типом float равно " + e);
+double f = 6f;
+        System.out.println("Значение переменной f с типом double равно " + f);
+        float g = 27.12f;
+        long h = 987678965549L;
+        float i = 2.786f;
+        short j = 569;
+        short k = -159;
+        short l = 27897;
+        byte m = 67;
+byte class1 = 23;
+byte class2 = 27;
+byte class3 = 30;
+short totalSheets = 480;
+int totalStudents = class1 + class2 + class3;
+int studentsSheet = totalSheets / totalStudents;
+        System.out.println("На каждого ученика рассчитано " + studentsSheet + " листов бумаги");
+        byte bottles = 16;
+        byte time = 2;
+        short time2 = 20;
+        short time3 = 1440;
+        short time4 = 4320;
+        int time5 = 44640;
+        int time6 = (time2 / time) * bottles;
+        int time7 = (time3 / time) * bottles;
+        int time8 = (time4 / time) * bottles;
+        int time9 = (time5 / time) * bottles;
+        System.out.println("За " + time2 + " минут машина произвела " + time6 + " штук бутылок");
+        System.out.println("За " + time3 + " минут машина произвела " + time7 + " штук бутылок");
+        System.out.println("За " + time4 + " минут машина произвела " + time8 + " штук бутылок");
+        System.out.println("За " + time5 + " минут машина произвела " + time9 + " штук бутылок");
+byte totalCans = 120;
+byte white = 2;
+byte brown = 4;
+int oneClass = white + brown;
+int totalClass = totalCans / oneClass;
+int whiteCans = white * totalClass;
+int brownCans = brown * totalClass;
+        System.out.println("В школе, где " + totalClass + " классов, нужно " + whiteCans + " банок белой краски и " + brownCans + " банок коричневой краски");
     }
 }
