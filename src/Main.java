@@ -48,5 +48,33 @@ int totalClass = totalCans / oneClass;
 int whiteCans = white * totalClass;
 int brownCans = brown * totalClass;
         System.out.println("В школе, где " + totalClass + " классов, нужно " + whiteCans + " банок белой краски и " + brownCans + " банок коричневой краски");
+        byte bananas = 5;
+        short milk1 = 200;
+        short milk2 = 100;
+        int milk = milk1 / milk2;
+        byte iceCream = 2;
+        byte eggs = 4;
+        byte weightBananas = 80;
+        byte weightMilk = 105;
+        byte weightIceCream = 100;
+        byte weightEggs = 70;
+        int weightProducts = (bananas * weightBananas) + (milk * weightMilk) + (iceCream * weightIceCream) + (eggs * weightEggs);
+            System.out.println(weightProducts + " - вес в граммах");
+        float weightKg = 1000f;
+        float weightProductsKg = (weightProducts / weightKg);
+            System.out.println(weightProductsKg + " - вес в килограммах");
+byte kg = 7;
+short gr = 1000;
+int weight = kg * gr;
+short weight1 = 250;
+short weight2 = 500;
+int weight3 = weight / weight1;
+            System.out.println(weight3 + " дней потребуется, при сжигании " + weight1 + " грамм в день");
+int weight4 = weight / weight2;
+            System.out.println(weight4 + " дней потребуется, при сжигании " + weight2 + " грамм в день");
+float averageWeight = (weight1 + weight2) / 2f;
+float daysOnAverage = weight / averageWeight;
+            System.out.println(daysOnAverage + " дней потребуется, при сжигании " + averageWeight + " грамм в день");
+
     }
 }
